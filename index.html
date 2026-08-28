@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>ALFREDY STUDIOS</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #0b0b0b;
+      color: white;
+    }
+
+    header {
+      padding: 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #111;
+      border-bottom: 1px solid #292929;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: #ff2020;
+    }
+
+    .login-btn {
+      background: #ff2020;
+      color: white;
+      border: none;
+      padding: 10px 16px;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+
+    .hero {
+      padding: 55px 20px;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 38px;
+      margin-bottom: 15px;
+    }
+
+    .hero h1 span {
+      color: #ff2020;
+    }
+
+    .hero p {
+      color: #aaa;
+      line-height: 1.6;
+      margin-bottom: 25px;
+    }
+
+    .join-btn {
+      display: inline-block;
+      background: #ff2020;
+      color: white;
+      padding: 13px 25px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .section {
+      padding: 25px 18px;
+    }
+
+    .section h2 {
+      margin-bottom: 18px;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .card {
+      background: #171717;
+      padding: 25px 12px;
+      border-radius: 12px;
+      text-align: center;
+      border: 1px solid #292929;
+    }
+
+    .card .icon {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+
+    .card h3 {
+      font-size: 16px;
+    }
+
+    .card p {
+      color: #999;
+      font-size: 13px;
+      margin-top: 6px;
+    }
+
+    footer {
+      margin-top: 30px;
+      padding: 25px;
+      text-align: center;
+      color: #777;
+      border-top: 1px solid #292929;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">ALFREDY STUDIOS</div>
+    <button class="login-btn">LOGIN</button>
+  </header>
+
+  <section class="hero">
+    <h1>Welcome to <span>ALFREDY</span></h1>
+
+    <p>
+      Watch videos, discover creators and join live experiences
+      all in one platform.
+    </p>
+
+    <a href="#" class="join-btn">CREATE ACCOUNT</a>
+  </section>
+
+  <section class="section">
+    <h2>Explore</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <div class="icon">🔴</div>
+        <h3>LIVE</h3>
+        <p>Discover creators who are live now.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">🎬</div>
+        <h3>VIDEOS</h3>
+        <p>Watch videos from different creators.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">👥</div>
+        <h3>CREATORS</h3>
+        <p>Find and follow your favourite creators.</p>
+      </div>
+
+      <div class="card">
+        <div class="icon">⭐</div>
+        <h3>SUBSCRIPTIONS</h3>
+        <p>Subscribe directly to creators.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <footer>
+    © 2026 ALFREDY STUDIOS
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Create Account - ALFREDY STUDIOS</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #080808;
+      color: white;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 420px;
+      background: #151515;
+      padding: 30px 22px;
+      border-radius: 18px;
+      border: 1px solid #292929;
+      box-shadow: 0 15px 40px rgba(0,0,0,.5);
+    }
+
+    .logo {
+      text-align: center;
+      color: #ff2020;
+      font-size: 25px;
+      font-weight: bold;
+      margin-bottom: 8px;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #999;
+      margin-bottom: 28px;
+    }
+
+    label {
+      display: block;
+      margin: 15px 0 7px;
+      font-size: 14px;
+    }
+
+    input,
+    select {
+      width: 100%;
+      padding: 13px;
+      border-radius: 9px;
+      border: 1px solid #333;
+      background: #0d0d0d;
+      color: white;
+      outline: none;
+    }
+
+    input:focus,
+    select:focus {
+      border-color: #ff2020;
+    }
+
+    .create-btn {
+      width: 100%;
+      margin-top: 24px;
+      padding: 14px;
+      border: none;
+      border-radius: 10px;
+      background: #ff2020;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .create-btn:active {
+      transform: scale(.98);
+    }
+
+    .login {
+      text-align: center;
+      margin-top: 20px;
+      color: #999;
+      font-size: 14px;
+    }
+
+    .login a {
+      color: #ff2020;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .note {
+      margin-top: 20px;
+      padding: 12px;
+      border-radius: 9px;
+      background: #1d1d1d;
+      color: #888;
+      font-size: 12px;
+      line-height: 1.5;
+      text-align: center;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="logo">ALFREDY STUDIOS</div>
+
+    <p class="subtitle">Create your account</p>
+
+    <form id="registerForm">
+
+      <label>Full Name</label>
+      <input
+        type="text"
+        id="name"
+        placeholder="Enter your name"
+        required
+      >
+
+      <label>Username</label>
+      <input
+        type="text"
+        id="username"
+        placeholder="@username"
+        required
+      >
+
+      <label>Email</label>
+      <input
+        type="email"
+        id="email"
+        placeholder="example@email.com"
+        required
+      >
+
+      <label>Password</label>
+      <input
+        type="password"
+        id="password"
+        placeholder="Create password"
+        required
+      >
+
+      <label>Account Type</label>
+
+      <select id="accountType" required>
+        <option value="">Choose account type</option>
+        <option value="viewer">Viewer</option>
+        <option value="creator">Creator</option>
+      </select>
+
+      <button class="create-btn" type="submit">
+        CREATE ACCOUNT
+      </button>
+
+    </form>
+
+    <div class="login">
+      Already have an account?
+      <a href="login.html">Login</a>
+    </div>
+
+    <div class="note">
+      By creating an account, you agree to follow
+      ALFREDY STUDIOS community rules.
+    </div>
+
+  </div>
+
+  <script>
+    document.getElementById("registerForm").addEventListener("submit", function(e) {
+
+      e.preventDefault();
+
+      const name = document.getElementById("name").value;
+      const username = document.getElementById("username").value;
+      const accountType = document.getElementById("accountType").value;
+
+      alert(
+        "Account form submitted!\\n\\n" +
+        "Name: " + name +
+        "\\nUsername: @" + username +
+        "\\nAccount: " + accountType
+      );
+
+    });
+  </script>
+
+</body>
+</html>
